@@ -16,3 +16,4 @@ The ADCP's are surface mounted and located at the bow and stern of the TDP with 
 |Ping Interval|2 s|
 
 ## Data Download
+Data from the ADCP's can be downloaded from the [Living Bridge Project website.](http://livingbridge.unh.edu/?page_id=1988)
