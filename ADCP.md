@@ -21,59 +21,31 @@ Data from the ADCP's can be downloaded from the [Living Bridge Project website.]
 The ADCP data is separated into different tables, described below.  
 ### ADCP#* - Header Information
 
-|Column Number [1,2]|Parameter|Description|
+|Column Number [1,2]**|Parameter|Description|
 |---|---|---|
 |1|timestamp|EST (YYYY-MM-DD hh:mm:ssssssssss)|
 |2|timestamp_utc|UTC (YYYY-MM-DD hh:mm:ssssssssss)|
 |3|sequence_number|Internal database number|
-|4|ADCP1ENS_NUM_VAL0|Ensemble number assigned by ADCP|
-|5|ADCP1BAD_PINGS_VAL0|Number of abnormal ping results|
-|6|ADCP1BATT_VOLT_VAL0|Battery voltage [V]|
-|7|ADCP1BIN_LENGTH_VAL0|Bin length [cm]|
-|8|ADCP1BLANK_DIST_VAL0|Blanking distance [cm]|
-|9|ADCP1ERR_CODE_VAL0|Error code from ADCP (zero is normal)|
-|10|ADCP1HEADING_MEAN_VAL0|Heading, mean [degrees]|
-|11|ADCP1HEADING_STDDEV_VAL0|Heading, standard deviation [degrees]|
-|12|ADCP1NUM_BINS_VAL0|Number of bins|
-|13|ADCP1NUM_PINGS_VAL0|Number of pings|
-|14|ADCP1PITCH_MEAN_VAL0|Pitch, mean [degrees]|
-|15|ADCP1PITCH_STDDEV_VAL0|Pitch, standard deviation [degrees]|
-|16|ADCP1POWER_VAL0|Power [on/off]|
-|17|ADCP1PRESSURE_VAL0|Pressure [psi]|
-|18|ADCP1ROLL_MEAN_VAL0|Roll, mean [degrees]|
-|19|ADCP1ROLL_STDDEV_VAL0|Roll, standard deviation [degrees]|
-|20|ADCP1SENSOR_DEPTH_VAL0|Sensor depth [m]|
-|21|ADCP1TEMP_VAL0|Temperature [degrees C]|
-|22|ADCP1BOTTOM_ESTIMATE_VAL0|***|
-|23|ADCP1BT_TEMPERATURE_VAL0|***|
-
-### ADCP2 - Header Information
-
-|Column Number|Parameter|Description|
-|---|---|---|
-|1|timestamp|EST (YYYY-MM-DD hh:mm:ssssssssss)|
-|2|timestamp_utc|UTC (YYYY-MM-DD hh:mm:ssssssssss)|
-|3|sequence_number|Internal database number|
-|4|ADCP2BAD_PINGS_VAL0|Number of abnormal ping results|
-|5|ADCP2BATT_VOLT_VAL0|Battery voltage [V]|
-|6|ADCP2BIN_LENGTH_VAL0|Bin length [cm]|
-|7|ADCP2BLANK_DIST_VAL0|Blanking distance [cm]|
-|8|ADCP2ENS_NUM_VAL0|Ensemble number assigned by ADCP|
-|9|ADCP2ERR_CODE_VAL0|Error code from ADCP (zero is normal)|
-|10|ADCP2HEADING_MEAN_VAL0|Heading, mean [degrees]|
-|11|ADCP2HEADING_STDDEV_VAL0|Heading, standard deviation [degrees]|
-|12|ADCP2NUM_BINS_VAL0|Number of bins|
-|13|ADCP2NUM_PINGS_VAL0|Number of pings|
-|14|ADCP2PITCH_MEAN_VAL0|Pitch, mean [degrees]|
-|15|ADCP2PITCH_STDDEV_VAL0|Pitch, standard deviation [degrees]|
-|16|ADCP2PRESSURE_VAL0|Pressure [psi]|
-|17|ADCP2ROLL_MEAN_VAL0|Roll, mean [degrees]|
-|18|ADCP2ROLL_STDDEV_VAL0|Roll, standard deviation [degrees]|
-|19|ADCP2SENSOR_DEPTH_VAL0|Sensor depth [m]|
-|20|ADCP2TEMP_VAL0|Temperature [degrees C]|
-|21|ADCP2POWER_VAL0|Power [on/off]|
-|22|ADCP2BOTTOM_ESTIMATE_VAL0|***|
-|23|ADCP2BT_TEMPERATURE_VAL0|***|
+|4,8|ADCP#ENS_NUM_VAL0|Ensemble number assigned by ADCP|
+|5,4|ADCP#BAD_PINGS_VAL0|Number of abnormal ping results|
+|6,5|ADCP#BATT_VOLT_VAL0|Battery voltage [V]|
+|7,6|ADCP#BIN_LENGTH_VAL0|Bin length [cm]|
+|8,7|ADCP#BLANK_DIST_VAL0|Blanking distance [cm]|
+|9|ADCP#ERR_CODE_VAL0|Error code from ADCP (zero is normal)|
+|10|ADCP#HEADING_MEAN_VAL0|Heading, mean [degrees]|
+|11|ADCP#HEADING_STDDEV_VAL0|Heading, standard deviation [degrees]|
+|12|ADCP#NUM_BINS_VAL0|Number of bins|
+|13|ADCP#NUM_PINGS_VAL0|Number of pings|
+|14|ADCP#PITCH_MEAN_VAL0|Pitch, mean [degrees]|
+|15|ADCP#PITCH_STDDEV_VAL0|Pitch, standard deviation [degrees]|
+|16,21|ADCP#POWER_VAL0|Power [on/off]|
+|17,16|ADCP#PRESSURE_VAL0|Pressure [psi]|
+|18,17|ADCP#ROLL_MEAN_VAL0|Roll, mean [degrees]|
+|19,18|ADCP#ROLL_STDDEV_VAL0|Roll, standard deviation [degrees]|
+|20,19|ADCP#SENSOR_DEPTH_VAL0|Sensor depth [m]|
+|21,20|ADCP#TEMP_VAL0|Temperature [degrees C]|
+|22|ADCP#BOTTOM_ESTIMATE_VAL0|***|
+|23|ADCP#BT_TEMPERATURE_VAL0|***|
 
 *Instrument number, #, replaced by 1 or 2 (locations indicated in the figure above)
 **For some of the tables the format differs from ADCP #1 and ADCP #2, so they are documented separately.  
