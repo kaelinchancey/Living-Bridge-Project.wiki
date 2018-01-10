@@ -18,11 +18,10 @@ The ADCP's are surface mounted and located at the bow and stern of the TDP with 
 ## Data Download
 Data from the ADCP's can be downloaded from the [Living Bridge Project website.](http://livingbridge.unh.edu/?page_id=1988)
 
-The ADCP data is separated into different tables, described below.  For some of the tables the format differs from ADCP #1 and ADCP #2, so they are documented separately.  
+The ADCP data is separated into different tables, described below.  
+### ADCP#* - Header Information
 
-### ADCP1 - Header Information
-
-|Column Number|Parameter|Description|
+|Column Number [1,2]|Parameter|Description|
 |---|---|---|
 |1|timestamp|EST (YYYY-MM-DD hh:mm:ssssssssss)|
 |2|timestamp_utc|UTC (YYYY-MM-DD hh:mm:ssssssssss)|
@@ -45,8 +44,8 @@ The ADCP data is separated into different tables, described below.  For some of 
 |19|ADCP1ROLL_STDDEV_VAL0|Roll, standard deviation [degrees]|
 |20|ADCP1SENSOR_DEPTH_VAL0|Sensor depth [m]|
 |21|ADCP1TEMP_VAL0|Temperature [degrees C]|
-|22|ADCP1BOTTOM_ESTIMATE_VAL0|*|
-|23|ADCP1BT_TEMPERATURE_VAL0|*|
+|22|ADCP1BOTTOM_ESTIMATE_VAL0|***|
+|23|ADCP1BT_TEMPERATURE_VAL0|***|
 
 ### ADCP2 - Header Information
 
@@ -73,8 +72,11 @@ The ADCP data is separated into different tables, described below.  For some of 
 |19|ADCP2SENSOR_DEPTH_VAL0|Sensor depth [m]|
 |20|ADCP2TEMP_VAL0|Temperature [degrees C]|
 |21|ADCP2POWER_VAL0|Power [on/off]|
-|22|ADCP2BOTTOM_ESTIMATE_VAL0|*|
-|23|ADCP2BT_TEMPERATURE_VAL0|*|
+|22|ADCP2BOTTOM_ESTIMATE_VAL0|***|
+|23|ADCP2BT_TEMPERATURE_VAL0|***|
 
-*Ignore this column in the header table.  This information is correctly reported in the bottom tracking table.  
+*Instrument number, #, replaced by 1 or 2 (locations indicated in the figure above)
+**For some of the tables the format differs from ADCP #1 and ADCP #2, so they are documented separately.  
+***Ignore this column in the header table.  This information is correctly reported in the bottom tracking table.  
+
 
