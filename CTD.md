@@ -22,18 +22,18 @@ Data from the CTD can be downloaded from the [Living Bridge Project website.](ht
 
 The data files are in the following format: 
 
-| Column Number |Parameter |Units |
+| Column Number |Parameter |Description |
 |---|---|---|
-| 1 |Timestamp (EST) |- |
-| 2 |Timestamp (UTC) |- |
-| 3 |Sequence Number | - |
-| 4 |Conductivity |mS/cm |
-| 5 |Density |kg/m^3 |
-| 6 |Chlorophyll |micro-g/l |
-| 7 |Power | On/Off |
-| 8 |Pressure |bar | 
-| 9 |Salinity |PSU |
-| 10 |Script Running |- |
-| 11 |Sound Speed |m/s |
-| 12 |Temperature |degrees F |
-| 13 |Turbidity | FTU |
+| 1 |timestamp | EST (YYYY-MM-DD hh:mm:ssssssssss) |
+| 2 |timestamp_utc | UTC (YYYY-MM-DD hh:mm:ssssssssss) |
+| 3 |sequence_number | Internal database number |
+| 4 |CTDCONDUCTIVITY_VAL0 | Conductivity [mS/cm] |
+| 5 |CTDDENSITY_VAL0 | Density [kg/m^3] (calculated) |
+| 6 |CTDFLOUROMETER_VAL0 | Chlorophyll [micro-g/l] |
+| 7 |CTDPOWER_VAL0|Power to instrument (on/off) |
+| 8 |CTDPRESSURE_VAL0|Pressure [bar] | 
+| 9 |CTDSALINITY_VAL0|Salinity [PSU] (calculated) |
+| 10 |CTDSCRIPT_RUNNING_VAL0|Data acquisition code info |
+| 11 |CTDSOUND_VEL_VAL0|Sound Speed [m/s] (calculated) |
+| 12 |CTDTEMPERATURE_VAL0|Temperature [degrees F] |
+| 13 |CTDTURBIDITY_VAL0|Turbidity [FTU] |
