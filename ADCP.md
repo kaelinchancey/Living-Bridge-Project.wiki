@@ -5,7 +5,7 @@ The LinkQuest FlowQuest 1000 is an ADCP with an operating frequency of 1000kHz u
 
 ## Mounting Locations
 The ADCP's are surface mounted and located at the bow and stern of the TDP with the instruments numbered so that the #1 is on the bow and #2 is on the stern.  The locations are detailed in the following diagram: 
-![](https://github.com/kaelinchancey/Living-Bridge-Project/blob/master/Instrument_Mounting_Locations.PNG)
+![](https://github.com/kaelinchancey/Living-Bridge-Project/blob/master/Instrument_Mounting_Locations_ADCP.png)
 
 ## Settings
 
