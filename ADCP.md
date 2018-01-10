@@ -23,7 +23,17 @@ The ADCP data is separated into different tables, described below.  For some of 
 |Table:|ADCP1|Header Information|
 |---|---|---|
 |Column Number|Parameter|Description|
-
+|1|timestamp|EST (mm:ssss)|
+|2|timestamp_utc|UTC (YYYY-MM-DD hh:mm:ssssssssss)|
+|3|sequence_number|Internal database number|
+|4|ADCP1ENS_NUM_VAL0|Ensemble number assigned by ADCP|
+|5|ADCP1BAD_PINGS_VAL0|Number of abnormal ping results|
+|6|ADCP1BATT_VOLT_VAL0|Battery voltage [V]|
+|7|ADCP1BIN_LENGTH_VAL0|Bin length [cm]|
+|8|ADCP1BLANK_DIST_VAL0|Blanking distance [cm]|
+|9|ADCP1ERR_CODE_VAL0|Error code from ADCP (zero is normal)|
+|10|ADCP1HEADING_MEAN_VAL0|Heading, mean [degrees]|
+|11|ADCP1HEADING_STDDEV_VAL0|Heading, standard deviation [degrees]|
 
 
 *# is the instrument number as specified in the figure above (1 or 2)
