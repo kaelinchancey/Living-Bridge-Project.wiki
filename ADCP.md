@@ -20,8 +20,9 @@ Data from the ADCP's can be downloaded from the [Living Bridge Project website.]
 
 The ADCP data is separated into different tables, described below.  
 
-|Table Name:|ADCP#|
-|Description: | Header Information|
+|Table Name:|ADCP#|---|
+|---|---|---|
+|Description: | Header Information|---|
 |Column Number|Parameter|Description|
 
 
