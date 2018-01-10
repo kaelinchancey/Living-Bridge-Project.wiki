@@ -34,7 +34,18 @@ The ADCP data is separated into different tables, described below.  For some of 
 |9|ADCP1ERR_CODE_VAL0|Error code from ADCP (zero is normal)|
 |10|ADCP1HEADING_MEAN_VAL0|Heading, mean [degrees]|
 |11|ADCP1HEADING_STDDEV_VAL0|Heading, standard deviation [degrees]|
+|12|ADCP1NUM_BINS_VAL0|Number of bins|
+|13|ADCP1NUM_PINGS_VAL0|Number of pings|
+|14|ADCP1PITCH_MEAN_VAL0|Pitch, mean [degrees]|
+|15|ADCP1PITCH_STDDEV_VAL0|Pitch, standard deviation [degrees]|
+|16|ADCP1POWER_VAL0|Power [on/off]|
+|17|ADCP1PRESSURE_VAL0|Pressure [psi]|
+|18|ADCP1ROLL_MEAN_VAL0|Roll, mean [degrees]|
+|19|ADCP1ROLL_STDDEV_VAL0|Roll, standard deviation [degrees]|
+|20|ADCP1SENSOR_DEPTH_VAL0|Sensor depth [m]|
+|21|ADCP1TEMP_VAL0|Temperature [degrees C]|
+|22|ADCP1BOTTOM_ESTIMATE_VAL0|*|
+|23|ADCP1BT_TEMPERATURE_VAL0|*|
 
-
-*# is the instrument number as specified in the figure above (1 or 2)
+*Ignore this column in the header table.  This information is correctly reported in the bottom tracking table.  
 
