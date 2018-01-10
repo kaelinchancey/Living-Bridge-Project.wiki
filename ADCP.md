@@ -48,7 +48,7 @@ The ADCP data is separated into different tables, described below.
 |22|ADCP#BOTTOM_ESTIMATE_VAL0|***|
 |23|ADCP#BT_TEMPERATURE_VAL0|***|
 
-### ADCP#_INSVEL _%* - Instrument Coordinate Velocity
+### ADCP#_ INSVEL_%* - Instrument Coordinate Velocity
 X,Y, and Z components as defined: X (beam 3 → beam 1), Y (beam 4 → beam 2), Z (Away from ADCP, down)
 Compensated for pitch and roll angles
 
