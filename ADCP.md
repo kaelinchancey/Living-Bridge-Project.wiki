@@ -27,28 +27,28 @@ The ADCP data is separated into different tables, described below.
 |1|timestamp|EST (YYYY-MM-DD hh:mm:ssssssssss)|
 |2|timestamp_utc|UTC (YYYY-MM-DD hh:mm:ssssssssss)|
 |3|sequence_number|Internal database number|
-|4,8|ADCP1ENS_NUM_VAL0|Ensemble number assigned by ADCP|
-|5,4|ADCP1BAD_PINGS_VAL0|Number of abnormal ping results|
-|6,5|ADCP1BATT_VOLT_VAL0|Battery voltage [V]|
-|7,6|ADCP1BIN_LENGTH_VAL0|Bin length [cm]|
-|8,7|ADCP1BLANK_DIST_VAL0|Blanking distance [cm]|
-|9|ADCP1ERR_CODE_VAL0|Error code from ADCP|
-|10|ADCP1HEADING_MEAN_VAL0|Heading, mean [degrees]|
-|11|ADCP1HEADING_STDDEV_VAL0|Heading, standard deviation [degrees]|
-|12|ADCP1NUM_BINS_VAL0|Number of bins|
-|13|ADCP1NUM_PINGS_VAL0|Number of pings|
-|14|ADCP1PITCH_MEAN_VAL0|Pitch, mean [degrees]|
-|15|ADCP1PITCH_STDDEV_VAL0|Pitch, standard deviation [degrees]|
-|16,21|ADCP1POWER_VAL0|Power [on/off]|
-|17,16|ADCP1PRESSURE_VAL0|Pressure [psi]|
-|18,17|ADCP1ROLL_MEAN_VAL0|Roll, mean [degrees]|
-|19,18|ADCP1ROLL_STDDEV_VAL0|Roll, standard [degrees]|
-|20,19|ADCP1SENSOR_DEPTH_VAL0|Sensor depth [m]|
-|21,20|ADCP1TEMP_VAL0|Temperature [degrees C]|
-|22|ADCP1BOTTOM_ESTIMATE_VAL0|***|
-|23|ADCP1BT_TEMPERATURE_VAL0|***|
+|4,8|ADCP#ENS_NUM_VAL0|Ensemble number assigned by ADCP|
+|5,4|ADCP#BAD_PINGS_VAL0|Number of abnormal ping results|
+|6,5|ADCP#BATT_VOLT_VAL0|Battery voltage [V]|
+|7,6|ADCP#BIN_LENGTH_VAL0|Bin length [cm]|
+|8,7|ADCP#BLANK_DIST_VAL0|Blanking distance [cm]|
+|9|ADCP#ERR_CODE_VAL0|Error code from ADCP|
+|10|ADCP#HEADING_MEAN_VAL0|Heading, mean [degrees]|
+|11|ADCP#HEADING_STDDEV_VAL0|Heading, standard deviation [degrees]|
+|12|ADCP#NUM_BINS_VAL0|Number of bins|
+|13|ADCP#NUM_PINGS_VAL0|Number of pings|
+|14|ADCP#PITCH_MEAN_VAL0|Pitch, mean [degrees]|
+|15|ADCP#PITCH_STDDEV_VAL0|Pitch, standard deviation [degrees]|
+|16,21|ADCP#POWER_VAL0|Power [on/off]|
+|17,16|ADCP#PRESSURE_VAL0|Pressure [psi]|
+|18,17|ADCP#ROLL_MEAN_VAL0|Roll, mean [degrees]|
+|19,18|ADCP#ROLL_STDDEV_VAL0|Roll, standard [degrees]|
+|20,19|ADCP#SENSOR_DEPTH_VAL0|Sensor depth [m]|
+|21,20|ADCP#TEMP_VAL0|Temperature [degrees C]|
+|22|ADCP#BOTTOM_ESTIMATE_VAL0|***|
+|23|ADCP#BT_TEMPERATURE_VAL0|***|
 
-* # is the instrument number as specified in the figure above (1 or 2)
+* The # symbol represents the instrument number as specified in the figure above (1 or 2).
 
 ** Some of the table structures diff between ADCP #1 and ADCP #2.  If the parameter is in the same column number for both instruments then only one number is listed.  If the column numbers differ then the first number refers to ADCP #1 and the second number refers to ADCP #2.  
 
