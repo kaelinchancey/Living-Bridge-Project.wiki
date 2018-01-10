@@ -57,7 +57,7 @@ Compensated for pitch and roll angles
 |1|timestamp|EST (YYYY-MM-DD hh:mm:ssssssssss)|
 |2|timestamp_utc|UTC (YYYY-MM-DD hh:mm:ssssssssss)|
 |3|sequence_number|Internal database number|
-|4,8|ADCP#ENS_NUM_VAL0|Ensemble number assigned by ADCP|
+|4,204|ADCP#ENS_NUM_VAL0|Ensemble number assigned by ADCP|
 
 *The # symbol represents the instrument number as specified in the figure above (1 or 2).  The % symbol represents the direction.  For instrument coordinate velocity and earth velocity % is X,Y,or Z (representing east, north, and down for earth velocity).
 
