@@ -60,7 +60,7 @@ Compensated for pitch and roll angles
 |3|sequence_number|Internal database number|
 |4,8|ADCP#ENS_NUM_VAL0|Ensemble number assigned by ADCP|
 
-*The # symbol represents the instrument number as specified in the figure above (1 or 2).  The % symbol represents the direction.  For instrument coordinate velocity and earth velocity % is X,Y,or Z (representing east, north, and down for earth velocity).  
+`*The # symbol represents the instrument number as specified in the figure above (1 or 2).  The % symbol represents the direction.  For instrument coordinate velocity and earth velocity % is X,Y,or Z (representing east, north, and down for earth velocity).  `
 
 **Some of the table structures diff between ADCP #1 and ADCP #2.  If the parameter is in the same column number for both instruments then only one number is listed.  If the column numbers differ then the first number refers to ADCP #1 and the second number refers to ADCP #2.  
 
