@@ -18,9 +18,9 @@ The ADCP's are surface mounted and located at the bow and stern of the TDP with 
 ## Data Download
 Data from the ADCP's can be downloaded from the [Living Bridge Project website.](http://livingbridge.unh.edu/?page_id=1988)
 
-The ADCP data is separated into different tables, described below.  
+The ADCP data is separated into different tables, described below.  For some of the tables the format differs from ADCP #1 and ADCP #2, so they are documented separately.  
 
-|Table:|ADCP#|Header Information|
+|Table:|ADCP1|Header Information|
 |---|---|---|
 |Column Number|Parameter|Description|
 
