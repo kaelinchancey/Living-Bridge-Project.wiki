@@ -48,7 +48,7 @@ The ADCP data is separated into different tables, described below.
 |22|ADCP#BOTTOM_ESTIMATE_VAL0|***|
 |23|ADCP#BT_TEMPERATURE_VAL0|***|
 
-### <ADCP#_INSVEL_%>* - Instrument Coordinate Velocity
+### ADCP#__INSVEL__%* - Instrument Coordinate Velocity
 X,Y, and Z components as defined: X (beam 3 → beam 1), Y (beam 4 → beam 2), Z (Away from ADCP, down)
 Compensated for pitch and roll angles
 
@@ -60,7 +60,7 @@ Compensated for pitch and roll angles
 |3|sequence_number|Internal database number|
 |4,8|ADCP#ENS_NUM_VAL0|Ensemble number assigned by ADCP|
 
-`*The # symbol represents the instrument number as specified in the figure above (1 or 2).  The % symbol represents the direction.  For instrument coordinate velocity and earth velocity % is X,Y,or Z (representing east, north, and down for earth velocity).  `
+*The # symbol represents the instrument number as specified in the figure above (1 or 2).  The % symbol represents the direction.  For instrument coordinate velocity and earth velocity % is X,Y,or Z (representing east, north, and down for earth velocity).
 
 **Some of the table structures diff between ADCP #1 and ADCP #2.  If the parameter is in the same column number for both instruments then only one number is listed.  If the column numbers differ then the first number refers to ADCP #1 and the second number refers to ADCP #2.  
 
