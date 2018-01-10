@@ -22,7 +22,18 @@ Data from the CTD can be downloaded from the [Living Bridge Project website.](ht
 
 The data files are in the following format: 
 
-| Column Number | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Parameter | Timestamp (EST) | Timestamp (UTC) | Sequence Number | Conductivity | Density | Chlorophyll | Power | Pressure | Salinity | Script Running | Sound Speed | Temperature | Turbidity |
-| Units | - | - | - | mS/cm | kg/m^3 | micro-g/l | On/Off | bar | PSU | - | m/s | degrees F | FTU |
+| Column Number |Parameter |Units |
+|---|---|---|
+| 1 |Timestamp (EST) |- |
+| 2 |Timestamp (UTC) |- |
+| 3 |Sequence Number | - |
+| 4 |Conductivity |mS/cm |
+| 5 |Density |kg/m^3 |
+| 6 |Chlorophyll |micro-g/l |
+| 7 |Power | On/Off |
+| 8 |Pressure |bar | 
+| 9 |Salinity |PSU |
+| 10 |Script Running |- |
+| 11 |Sound Speed |m/s |
+| 12 |Temperature |degrees F |
+| 13 |Turbidity | FTU |
