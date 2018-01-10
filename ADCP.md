@@ -21,7 +21,7 @@ Data from the ADCP's can be downloaded from the [Living Bridge Project website.]
 The ADCP data is separated into different tables, described below.  
 ### ADCP#* - Header Information
 
-|Column Number [1,2]**|Parameter|Description|
+|Column Number**|Parameter|Description|
 |---|---|---|
 |1|timestamp|EST (YYYY-MM-DD hh:mm:ssssssssss)|
 |2|timestamp_utc|UTC (YYYY-MM-DD hh:mm:ssssssssss)|
@@ -47,8 +47,8 @@ The ADCP data is separated into different tables, described below.
 |22|ADCP#BOTTOM_ESTIMATE_VAL0|***|
 |23|ADCP#BT_TEMPERATURE_VAL0|***|
 
-*Instrument number, #, replaced by 1 or 2 (locations indicated in the figure above)
-**For some of the tables the format differs from ADCP #1 and ADCP #2, so they are documented separately.  
+*Instrument number (#) replaced by 1 or 2 (locations indicated in the figure above).
+**For some of the tables the format differs from ADCP #1 and ADCP #2. If the parameter is in the same column number for both instruments only one number is given.  If the column number is different the first number refers to ADCP #1 and the second number refers to ADCP #2. 
 ***Ignore this column in the header table.  This information is correctly reported in the bottom tracking table.  
 
 
