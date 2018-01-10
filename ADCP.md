@@ -48,8 +48,8 @@ The ADCP data is separated into different tables, described below.
 |22|ADCP#BOTTOM_ESTIMATE_VAL0|***|
 |23|ADCP#BT_TEMPERATURE_VAL0|***|
 
-* The # symbol represents the instrument number as specified in the figure above (1 or 2).
+*The # symbol represents the instrument number as specified in the figure above (1 or 2).
 
-** Some of the table structures diff between ADCP #1 and ADCP #2.  If the parameter is in the same column number for both instruments then only one number is listed.  If the column numbers differ then the first number refers to ADCP #1 and the second number refers to ADCP #2.  
+**Some of the table structures diff between ADCP #1 and ADCP #2.  If the parameter is in the same column number for both instruments then only one number is listed.  If the column numbers differ then the first number refers to ADCP #1 and the second number refers to ADCP #2.  
 
-*** Should be ignored in the header table.  This information is available in the bottom tracking table.  
+***Should be ignored in the header table.  This information is available in the bottom tracking table.  
