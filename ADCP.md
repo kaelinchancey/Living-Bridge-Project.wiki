@@ -20,9 +20,9 @@ Data from the ADCP's can be downloaded from the [Living Bridge Project website.]
 
 The ADCP data is separated into different tables, described below.  For some of the tables the format differs from ADCP #1 and ADCP #2, so they are documented separately.  
 
-|Table:|ADCP1|Header Information|
-|---|---|---|
+###ADCP1 -- Header Information
 |Column Number|Parameter|Description|
+|---|---|---|
 |1|timestamp|EST (mm:ssss)|
 |2|timestamp_utc|UTC (YYYY-MM-DD hh:mm:ssssssssss)|
 |3|sequence_number|Internal database number|
