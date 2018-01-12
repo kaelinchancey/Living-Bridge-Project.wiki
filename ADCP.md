@@ -89,8 +89,8 @@ Water depth as calculated by ADCP.
 |1|timestamp|EST (YYYY-MM-DD hh:mm:ssssssssss)|
 |2|timestamp_utc|UTC (YYYY-MM-DD hh:mm:ssssssssss)|
 |3|sequence_number|Internal database number|
-|4|ADCP#BTBOTT_ESTIMATE_VAL0|Bottom estimate [m]|
-|5|ADCP#ENS_NUM_VAL0|Ensemble number assigned by ADCP|
+|4,5|ADCP#ENS_NUM_VAL0|Ensemble number assigned by ADCP|
+|5,4|ADCP#BTBOTT_ESTIMATE_VAL0|Bottom estimate [m]|
 |6|ADCP#BTERROR_VAL0|Flag if depth found for each beam|
 |7|ADCP#BTPING_NUM_VAL0|Bottom ping number in the ensemble, from 1 to 4|
 |8|ADCP#BTTEMPERATURE_VAL0|Water temperature [degrees C]|
@@ -102,7 +102,9 @@ Water depth as calculated by ADCP.
 |17|ADCP#BTRPH_VAL2|Heading|
 |18:20|ADCP#BTVEL_INS_VAL0...VAL2|Instrument coordinate velocity in X,Y,Z directions|
 |21|ADCP#BTVEL_INS_VAL3|Instrument coordinate velocity flag|
-|22|ADCP#BTVEL_NAV_VAL0...VAL3|Earth velocity in north, 
+|22:24|ADCP#BTVEL_NAV_VAL0...VAL2|Earth velocity in north, east, and down directions|
+|25|ADCP#BTVEL_NAV_VAL3|Earth velocity flag|
+|26:28|ADCP#BTVEL_RAD_VAL0...VAL3|Radial velocity along beams 1 to 4|
 
 *The # symbol represents the instrument number as specified in the figure above (1 or 2).  The % symbol represents the direction.  For instrument coordinate velocity and earth velocity % is X,Y,or Z (representing north,east, and down for earth velocity).  The $ symbol represents the beam number, the beams numbered 1 through 4 are pictured in the figure above.
 
