@@ -60,7 +60,7 @@ X,Y, and Z components as defined in figure above: X (beam 3 → beam 1), Y (beam
 |5:204,4:203|ADCP#INSVEL_%_VAL0...VAL199|Instrument coordinate velocity for bins 1 to 200**** [mm/s]|
 
 ### ADCP#_ EARTHVEL_%* - Earth Velocity
-X,Y, and Z components as defined as East, North, and Down based on the internal ADCP compass heading.
+X,Y, and Z components as defined as North,East, and Down based on the internal ADCP compass heading.
 
 |Column Number**|Parameter|Description|
 |---|---|---|
@@ -96,9 +96,15 @@ Water depth as calculated by ADCP.
 |8|ADCP#BTTEMPERATURE_VAL0|Water temperature [degrees C]|
 |9|ADCP#BTVOLTAGE_VAL0|Batter voltage [V]|
 |10:13|ADCP#VTDEPTH_VAL0...VAL3|Depth recorded from beams numbered 1 to 4|
-|14:17|ADCP#BTGOOD_VAL0...VAL3|Indicator if the bottom is found along the 4 beams|
+|14:17|ADCP#BTGOOD_VAL0...VAL3|Good bottom flag for beams numbered  1 to 4|
+|15|ADCP#BTRPH_VAL0|Roll|
+|16|ADCP#BTRPH_VAL1|Pitch|
+|17|ADCP#BTRPH_VAL2|Heading|
+|18:20|ADCP#BTVEL_INS_VAL0...VAL2|Instrument coordinate velocity in X,Y,Z directions|
+|21|ADCP#BTVEL_INS_VAL3|Instrument coordinate velocity flag|
+|22|ADCP#BTVEL_NAV_VAL0...VAL3|Earth velocity in north, 
 
-*The # symbol represents the instrument number as specified in the figure above (1 or 2).  The % symbol represents the direction.  For instrument coordinate velocity and earth velocity % is X,Y,or Z (representing east, north, and down for earth velocity).  The $ symbol represents the beam number, the beams numbered 1 through 4 are pictured in the figure above.
+*The # symbol represents the instrument number as specified in the figure above (1 or 2).  The % symbol represents the direction.  For instrument coordinate velocity and earth velocity % is X,Y,or Z (representing north,east, and down for earth velocity).  The $ symbol represents the beam number, the beams numbered 1 through 4 are pictured in the figure above.
 
 **Some of the table structures diff between ADCP #1 and ADCP #2.  If the parameter is in the same column number for both instruments then only one number is listed.  If the column numbers differ then the first number refers to ADCP #1 and the second number refers to ADCP #2.  
 
