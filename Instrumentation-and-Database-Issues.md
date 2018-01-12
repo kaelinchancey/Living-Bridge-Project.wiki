@@ -1,1 +1,1 @@
-List of issues with the instrumentation and data acquisition system.  This list will document any changes in instrument settings, breaks in data collection, and any other issues that arise that effect the data from instrumentation.  
+List of issues with the instrumentation and data acquisition system.  This list will document any changes in instrument settings, breaks in data collection, and any other issues or changes that effect the data from instrumentation.  
