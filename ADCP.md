@@ -57,9 +57,48 @@ X,Y, and Z components as defined in figure above: X (beam 3 → beam 1), Y (beam
 |2|timestamp_utc|UTC (YYYY-MM-DD hh:mm:ssssssssss)|
 |3|sequence_number|Internal database number|
 |4,204|ADCP#ENS_NUM_VAL0|Ensemble number assigned by ADCP|
-|5:204,4:203|ADCP#INSVEL_%_VAL0...VAL199|Instrument coordinate velocity for bins 1 to 200****|
+|5:204,4:203|ADCP#INSVEL_%_VAL0...VAL199|Instrument coordinate velocity for bins 1 to 200**** [mm/s]|
 
-*The # symbol represents the instrument number as specified in the figure above (1 or 2).  The % symbol represents the direction.  For instrument coordinate velocity and earth velocity % is X,Y,or Z (representing east, north, and down for earth velocity).
+### ADCP#_ EARTHVEL_%* - Earth Velocity
+X,Y, and Z components as defined as East, North, and Down based on the internal ADCP compass heading.
+
+|Column Number**|Parameter|Description|
+|---|---|---|
+|1|timestamp|EST (YYYY-MM-DD hh:mm:ssssssssss)|
+|2|timestamp_utc|UTC (YYYY-MM-DD hh:mm:ssssssssss)|
+|3|sequence_number|Internal database number|
+|4,204|ADCP#ENS_NUM_VAL0|Ensemble number assigned by ADCP|
+|5:204,4:203|ADCP#EARTHVEL_%_VAL0...VAL199|Earth velocity for bins 1 to 200**** [mm/s]|
+
+### ADCP#_ RADVEL_$* - Radial Velocity
+Along beam velocity for the beams numbered 1 through 4 as pictured in the figure above.
+
+|Column Number**|Parameter|Description|
+|---|---|---|
+|1|timestamp|EST (YYYY-MM-DD hh:mm:ssssssssss)|
+|2|timestamp_utc|UTC (YYYY-MM-DD hh:mm:ssssssssss)|
+|3|sequence_number|Internal database number|
+|4,204|ADCP#ENS_NUM_VAL0|Ensemble number assigned by ADCP|
+|5:204,4:203|ADCP#RADVEL_$_VAL0...VAL199|Radial velocity for bins 1 to 200**** [mm/s]|
+
+### ADCP#_BT* - Bottom Tracking
+Water depth as calculated by ADCP.
+
+|Column Number**|Parameter|Description|
+|---|---|---|
+|1|timestamp|EST (YYYY-MM-DD hh:mm:ssssssssss)|
+|2|timestamp_utc|UTC (YYYY-MM-DD hh:mm:ssssssssss)|
+|3|sequence_number|Internal database number|
+|4|ADCP#BTBOTT_ESTIMATE_VAL0|Bottom estimate [m]|
+|5|ADCP#ENS_NUM_VAL0|Ensemble number assigned by ADCP|
+|6|ADCP#BTERROR_VAL0|Flag if depth found for each beam|
+|7|ADCP#BTPING_NUM_VAL0|Bottom ping number in the ensemble, from 1 to 4|
+|8|ADCP#BTTEMPERATURE_VAL0|Water temperature [degrees C]|
+|9|ADCP#BTVOLTAGE_VAL0|Batter voltage [V]|
+|10:13|ADCP#VTDEPTH_VAL0...VAL3|Depth recorded from beams numbered 1 to 4|
+|14:17|ADCP#BTGOOD_VAL0...VAL3|Indicator if the bottom is found along the 4 beams|
+
+*The # symbol represents the instrument number as specified in the figure above (1 or 2).  The % symbol represents the direction.  For instrument coordinate velocity and earth velocity % is X,Y,or Z (representing east, north, and down for earth velocity).  The $ symbol represents the beam number, the beams numbered 1 through 4 are pictured in the figure above.
 
 **Some of the table structures diff between ADCP #1 and ADCP #2.  If the parameter is in the same column number for both instruments then only one number is listed.  If the column numbers differ then the first number refers to ADCP #1 and the second number refers to ADCP #2.  
 
