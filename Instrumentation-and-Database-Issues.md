@@ -1,9 +1,13 @@
 List of issues with the instrumentation and data acquisition system.  This list will document any changes in instrument settings, breaks in data collection, and any other issues or changes that effect the data from instrumentation.  
 
 2017.06.22 - CTD,ADCP's, and cameras connected to server and database.
+
 2017.06.26 - ADCP #2 pressure sensor and data cord locking sleeve broke off.
+
 2017.07.10 - ADCP #2 reinstalled on platform with pressure sensor attached.
+
 2017.07.11 – Incorrect values for salinity began being inputted into database, wrong formula was used. 
+
 2017.07.21 – ADCP 2 pressure sensor broke off again, instrument removed from platform.
 2017.07.24 – CTD data logging interval changed from 1 min to 5 min.
 2017.07.26 – ADCP 2 reinstalled facing opposite direction (towards Atlantic).  Bow light bar and camera removed because of mount and light bar damage.  
