@@ -4,7 +4,7 @@ List of issues with the instrumentation and data acquisition system.  This list 
 
 2017.06.26 - ADCP #2 pressure sensor and data cord locking sleeve broke off.
 
-2017.07.10 - ADCP #2 reinstalled on platform with pressure sensor attached.
+2017.07.10 - Velocity data tables began being populated in database, previous data only included header information.  ADCP #2 reinstalled on platform with pressure sensor attached.  
 
 2017.07.11 – Incorrect values for salinity began being inputted into database, wrong formula was used. 
 
