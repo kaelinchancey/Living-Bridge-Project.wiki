@@ -68,9 +68,9 @@ X,Y, and Z components as defined as North,East, and Down based on the internal A
 |2|timestamp_utc|UTC (YYYY-MM-DD hh:mm:ssssssssss)|
 |3|sequence_number|Internal database number|
 |4,204|ADCP#ENS_NUM_VAL0|Ensemble number assigned by ADCP|
-|5:204,4:203|ADCP#EARTHVEL_%_VAL0...VAL199|Earth velocity for bins 1 to 200**** [mm/s]|
+|5:204,4:203|ADCP#EARTH_VEL_%_VAL0...VAL199|Earth velocity for bins 1 to 200**** [mm/s]|
 
-### ADCP#_ RADVEL_$* - Radial Velocity
+### ADCP#_ RADVEL_CH$* - Radial Velocity
 Along beam velocity for the beams numbered 1 through 4 as pictured in the figure above.
 
 |Column Number**|Parameter|Description|
@@ -79,7 +79,7 @@ Along beam velocity for the beams numbered 1 through 4 as pictured in the figure
 |2|timestamp_utc|UTC (YYYY-MM-DD hh:mm:ssssssssss)|
 |3|sequence_number|Internal database number|
 |4,204|ADCP#ENS_NUM_VAL0|Ensemble number assigned by ADCP|
-|5:204,4:203|ADCP#RADVEL_$_VAL0...VAL199|Radial velocity for bins 1 to 200**** [mm/s]|
+|5:204,4:203|ADCP#RAD_VEL_CH$_VAL0...VAL199|Radial velocity for bins 1 to 200**** [mm/s]|
 
 ### ADCP#_BT* - Bottom Tracking
 Water depth as calculated by ADCP.
@@ -105,6 +105,40 @@ Water depth as calculated by ADCP.
 |22:24|ADCP#BTVEL_NAV_VAL0...VAL2|Earth velocity in north, east, and down directions|
 |25|ADCP#BTVEL_NAV_VAL3|Earth velocity flag|
 |26:28|ADCP#BTVEL_RAD_VAL0...VAL3|Radial velocity along beams 1 to 4|
+
+### ADCP#_GOODPINGS* - Percentage Good
+Number of good pings in each bin.
+
+|Column Number**|Parameter|Description|
+|---|---|---|
+|1|timestamp|EST (YYYY-MM-DD hh:mm:ssssssssss)|
+|2|timestamp_utc|UTC (YYYY-MM-DD hh:mm:ssssssssss)|
+|3|sequence_number|Internal database number|
+|4:203|ADCP#GOOD_PINGS_VAL0...VAL199|Number of good pings in bins 1 to 200|
+|204|ADCP#ENS_NUM_VAL0|Ensemble number assigned by ADCP|
+
+### ADCP#_SIGSTR_CH$* - Signal Strength
+Signal strength along each beam numbered 1 through 4 in each bin.
+
+|Column Number**|Parameter|Description|
+|---|---|---|
+|1|timestamp|EST (YYYY-MM-DD hh:mm:ssssssssss)|
+|2|timestamp_utc|UTC (YYYY-MM-DD hh:mm:ssssssssss)|
+|3|sequence_number|Internal database number|
+|4|ADCP#ENS_NUM_VAL0|Ensemble number assigned by ADCP|
+|5:204|ADCP#SIGSTR_CH$_VAL0...VAL199|Signal strength in bins 1 to 200 [dBm]|
+
+### ADCP#_SNR_CH$* - Signal to Noise Ratio
+Signal to noise ratio along each beam numbered 1 through 4 in each bin.
+
+|Column Number**|Parameter|Description|
+|---|---|---|
+|1|timestamp|EST (YYYY-MM-DD hh:mm:ssssssssss)|
+|2|timestamp_utc|UTC (YYYY-MM-DD hh:mm:ssssssssss)|
+|3|sequence_number|Internal database number|
+|4|ADCP#ENS_NUM_VAL0|Ensemble number assigned by ADCP|
+|5:204|ADCP#SNR_CH$_VAL0...VAL199|Signal to noise ratio in bins 1 to 200 [dB]|
+
 
 *The # symbol represents the instrument number as specified in the figure above (1 or 2).  The % symbol represents the direction.  For instrument coordinate velocity and earth velocity % is X,Y,or Z (representing north,east, and down for earth velocity).  The $ symbol represents the beam number, the beams numbered 1 through 4 are pictured in the figure above.
 
