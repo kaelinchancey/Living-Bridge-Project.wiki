@@ -1,0 +1,1 @@
+There are two LUXUS compact cameras installed on the turbine deployment platform (TDP).  
