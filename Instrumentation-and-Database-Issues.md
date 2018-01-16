@@ -6,3 +6,4 @@ List of issues with the instrumentation on the turbine deployment system (TDP) a
 |6/26/17|Pressure sensor and data cord locking sleeve broke off ADCP #2|ADCP #2|Break in data|
 |7/10/17|Velocity data tables from ADCP's began being populated in database, previous data only included header info|ADCP #1 & #2| Start of velocity data|
 |7/10/17|ADCP #2 repaired and reinstalled on TDP|ADCP #2|Data collection resumes|
+|7/11/17|Incorrect values for salinity began being inputted into database, wrong formula was used|CTD|Salinity data wrong|
