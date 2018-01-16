@@ -11,4 +11,5 @@ List of issues with the instrumentation on the turbine deployment system (TDP) a
 |7/24/17|CTD data logging interval changed from 1 min to 5 min|CTD|Setting change|
 |7/26/17|ADCP #2 reinstalled facing opposite direction (downriver)|ADCP #2|Data collection resumes, change in heading|
 |7/26/17|Camera and light bar #2 removed because of mount and light bar damage|Camera and light bar #2|Break in data|
+|8/4/17|Correct calculated values for salinity, sound speed, and density began being inputted into database|CTD|Additional correct data|
 
