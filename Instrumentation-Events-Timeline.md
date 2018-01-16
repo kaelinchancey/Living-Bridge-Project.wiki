@@ -1,1 +1,3 @@
+List of issues with the instrumentation on the turbine deployment system (TDP) and data acquisition system.  This list will document any changes in instrument settings, breaks in data collection, and any other issues or changes that effect the data from instrumentation.
 
+...
