@@ -3,6 +3,6 @@ List of issues with the instrumentation on the turbine deployment system (TDP) a
 |Date|Description|Instruments Effected|Effect on Data|
 |---|---|---|---|
 |6/22/17|TDP deployed, instruments connected to database for first time|ADCP's, CTD, Cameras, and Light Bars|Start time for data collection|
-|6/26/17|Pressure sensor and data cord locking sleeve broke off ADCP #2|ADCP #2|Break in data from ADCP #2|
+|6/26/17|Pressure sensor and data cord locking sleeve broke off ADCP #2|ADCP #2|Break in data|
 |7/10/17|Velocity data tables from ADCP's began being populated in database, previous data only included header info|ADCP #1 & #2| Start of velocity data|
-|7/10/17|ADCP #2 repaired and reinstalled on TDP|
+|7/10/17|ADCP #2 repaired and reinstalled on TDP|ADCP #2|Data collection resumes|
